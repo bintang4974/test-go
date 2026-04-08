@@ -23,12 +23,13 @@ Server akan berjalan di `http://localhost:3000`
 
 ## Endpoints
 
-Method    Endpoint      Desc
-GET       /tasks        Ambil semua task
-GET       /tasks/:id    Ambil task by ID
-POST      /tasks        Buat task baru
-PUT       /tasks/:id    Update task (baru)
-DELETE    /tasks/:id    Hapus task
+| Method | Endpoint      | Deskripsi            |
+|--------|---------------|----------------------|
+| GET    | /tasks        | Ambil semua task     |
+| GET    | /tasks/:id    | Ambil task by ID     |
+| POST   | /tasks        | Buat task baru       |
+| PUT    | /tasks/:id    | Update task *(baru)* |
+| DELETE | /tasks/:id    | Hapus task           |
 
 
 ## Bug yang Ditemukan dan Cara Memperbaikinya
